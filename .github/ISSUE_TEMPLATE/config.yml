@@ -1,0 +1,6 @@
+# Ideolect · Securenetes | .github | SPDX-License-Identifier: Apache-2.0 | (c) 2026 Mahammadali Palsaniya (Ideolect)
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability privately
+    url: https://github.com/Ideolect/Securenetes/security/advisories/new
+    about: Never report a vulnerability in a public issue.
