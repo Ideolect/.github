@@ -9,16 +9,17 @@
 
 ## Securenetes
 
-**Every hole found. Every fix proven. Then locked.** Securenetes maps a company's infrastructure, builds a mirror of
-it, attacks only the mirror, proves each fix there, applies the same fix to the real systems, locks it so the hole
-never comes back, and fights live attacks beside them: Kubernetes, CI/CD, code and dependencies, Linux hosts and
-their network, AWS, web apps and more, in one static Go binary.
+**Proof-driven security for the whole infrastructure stack.** Scanners report what *might* be wrong; Securenetes
+proves what *is* exploitable, ships each fix with the evidence that it works, and enforces it so the exposure cannot
+return: Kubernetes, CI/CD, code and dependencies, Linux hosts and their network, AWS, web apps and more, in one
+static Go binary. Every check runs in short-lived isolated sandboxes; nothing in production changes until you
+approve it.
 
 ```mermaid
 flowchart LR
-  M["🗺️ Map"] --> T["🪞 Mirror"] --> A["⚔️ Attack the mirror"] --> H["🩹 Heal, proven"]
-  H --> P["✅ Apply"] --> L["🔒 Lock"] --> F["🛡️ Fight back live"]
-  F -. every new change .-> M
+  D["🔍 Discover"] --> V["🧪 Validate in an isolated sandbox"] --> R["🩹 Verified fix + signed evidence"]
+  R --> E["🔒 Enforce"] --> L["🛡️ Defend live"]
+  L -. every new change .-> D
 ```
 
 | Repository | What it is |
@@ -29,8 +30,8 @@ flowchart LR
 | [securenetes-siem](https://github.com/Ideolect/securenetes-siem) | Detections and dashboards for Sentinel, Splunk and Elastic, reading Securenetes' OCSF events |
 | [securenetes-guard](https://github.com/Ideolect/securenetes-guard) | A browser guard that keeps Aadhaar, PAN, keys and customer data out of AI tools; text never leaves the browser |
 
-**Try it:** `securenetes on ./your-infra` runs the whole loop on your own machine; nothing real changes until you
-add `--apply`, and only after the mirror passed.
+**Try it:** `securenetes on ./your-infra` runs on your own machine; nothing in production changes until you add
+`--apply`, and only fixes that passed validation are applied.
 
 Website: [securenetes.storive.in](https://securenetes.storive.in) · Security reports: [SECURITY.md](https://github.com/Ideolect/.github/blob/main/SECURITY.md) · Contributing: [CONTRIBUTING.md](https://github.com/Ideolect/.github/blob/main/CONTRIBUTING.md)
 
