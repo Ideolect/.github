@@ -48,33 +48,21 @@ Nothing below ✅ is claimed as shipped, and versioned releases follow these tas
 
 | Horizon | Goal | Task groups | Steps |
 |---|---|---|---|
-| **Horizon 0 — Foundation (done)** | The plane foundation, clean architecture, own security, measurement seeds and independent confirm, merged on main. | 11 | ✅ 41 · 🟡 1 · ⬜ 0 |
-| **Horizon 1 — MVP** | A stranger installs Securenetes, points it at their own infrastructure, and watches it prove a real multi-step attack, heal it with signed evidence, and catch and contain a live attack on a real cluster; a 14-day Shadow Mode pilot shows a CISO what it caught and proved. | 21 | ✅ 2 · 🟡 48 · ⬜ 55 |
-| **Horizon 2 — Product for paying companies** | Every common infrastructure a startup to a large company runs is covered with proof; the hosted plane is production-grade; data security reaches the depth of the leading data-security platforms, with exposures proven on the mirror instead of only listed. | 37 | ✅ 0 · 🟡 37 · ⬜ 123 |
-| **Horizon 3 — Frontier: the autonomous containment plane** | Securenetes becomes the execution layer of the SOC: it reads the kernel and runtime directly, investigates autonomously, replays every conclusion on an isolated duplicate (microVM tier), contains the exact process, socket or session without cutting legitimate traffic, and heals the cause. | 22 | ✅ 0 · 🟡 35 · ⬜ 67 |
-| **Horizon 4 — Category leader** | The platform large enterprises standardise on: one console for red, blue and purple; findings lifecycle and reports for every reader; enterprise identity and data governance; compliance evidence from signed attestations; ecosystem integrations; new domains (mobile, IoT, people and physical) with honest scope. | 18 | ✅ 0 · 🟡 45 · ⬜ 27 |
+| **Horizon 0 — Foundation (done)** | the plane, clean architecture, own security, measurement seeds | 11 | ✅ 41 · 🟡 1 · ⬜ 0 |
+| **Horizon 1 — MVP** | a stranger proves a real multi-step attack on their own infrastructure, heals it with signed evidence and contains a live attack on a real cluster | 21 | ✅ 2 · 🟡 48 · ⬜ 55 |
+| **Horizon 2 — Product for paying companies** | every common infrastructure covered with proof; a production-grade hosted plane; data security proven, not only listed | 37 | ✅ 0 · 🟡 37 · ⬜ 123 |
+| **Horizon 3 — Frontier: the autonomous containment plane** | the execution layer of the SOC: kernel and runtime read directly, every conclusion replayed in a microVM, exact containment | 22 | ✅ 0 · 🟡 35 · ⬜ 67 |
+| **Horizon 4 — Category leader** | one console for red, blue and purple; enterprise identity, governance and compliance evidence | 18 | ✅ 0 · 🟡 45 · ⬜ 27 |
 
 ## 🧭 How we build
 
 - **Solution first.** Every finding, message and page leads with the fix.
 - **Proof, not claims.** A finding counts only when an attack worked on an isolated duplicate; a fix ships only when
   the re-attack fails and the service stays healthy.
-- **One static Go binary**, and around it the language each job needs: YAML for packs, each SIEM's own query
-  language, TypeScript for the browser guard.
+- **One static Go binary.** C is kept for the planned eBPF kernel probes, attack frameworks and open-source tools run
+  only in isolated containers, packs are YAML, and the browser parts are TypeScript and type-checked JavaScript with
+  no framework.
 - **Open core.** The Securenetes core is Apache-2.0 and built in the open.
-
-### Languages: Go is the binary
-
-| Language | Where | Never |
-|---|---|---|
-| **Go** | the binary, the `/v1` server, Enterprise, CI gates, the microVM tier | — |
-| **C** | eBPF kernel programs only | anywhere else |
-| **Rust** | a separate sidecar only, and only once a benchmark proves it | none today |
-| **Ruby / Python** | Metasploit / Caldera, only inside mirror containers | never in the binary |
-| **SQL** | SQLite / PostgreSQL | — |
-| **TypeScript** | the browser guard | — |
-| **JavaScript (type-checked)** | the console and website | no framework |
-| **YAML / KQL / SPL / EQL** | rules, packs, SIEM content | — |
 
 ## 🚧 Also at Ideolect
 
