@@ -3,7 +3,7 @@
 
 # Ideolect
 
-**Open-source software built in Gujarat, India, for the whole world.**
+**software is built in India, for the whole world.**
 
 </div>
 
