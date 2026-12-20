@@ -63,6 +63,19 @@ Nothing below ✅ is claimed as shipped, and versioned releases follow these tas
   language, TypeScript for the browser guard.
 - **Open core.** The Securenetes core is Apache-2.0 and built in the open.
 
+### Languages: Go is the binary
+
+| Language | Where | Never |
+|---|---|---|
+| **Go** | the binary, the `/v1` server, Enterprise, CI gates, the microVM tier | — |
+| **C** | eBPF kernel programs only | anywhere else |
+| **Rust** | a separate sidecar only, and only once a benchmark proves it | none today |
+| **Ruby / Python** | Metasploit / Caldera, only inside mirror containers | never in the binary |
+| **SQL** | SQLite / PostgreSQL | — |
+| **TypeScript** | the browser guard | — |
+| **JavaScript (type-checked)** | the console and website | no framework |
+| **YAML / KQL / SPL / EQL** | rules, packs, SIEM content | — |
+
 ## 🚧 Also at Ideolect
 
 | Project | What it is | Status |
