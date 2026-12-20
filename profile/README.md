@@ -41,13 +41,27 @@ until you add `--apply`, and only fixes that passed validation are applied.
 **Honest status:** live enforcement on a real cluster and public recall and precision numbers are **NOT RUN** yet;
 until they run, every Securenetes page says so.
 
+## 📍 The master plan
+
+Securenetes is built to one master roadmap, horizon by horizon. ✅ done on `main` · 🟡 partly built · ⬜ planned.
+Nothing below ✅ is claimed as shipped, and versioned releases follow these tasks.
+
+| Horizon | Goal | Task groups | Steps |
+|---|---|---|---|
+| **Horizon 0 — Foundation (done)** | the plane, clean architecture, own security, measurement seeds | 11 | ✅ 41 · 🟡 1 · ⬜ 0 |
+| **Horizon 1 — MVP** | a stranger proves a real multi-step attack on their own infrastructure, heals it with signed evidence and contains a live attack on a real cluster | 21 | ✅ 2 · 🟡 48 · ⬜ 55 |
+| **Horizon 2 — Product for paying companies** | every common infrastructure covered with proof; a production-grade hosted plane; data security proven, not only listed | 37 | ✅ 0 · 🟡 37 · ⬜ 123 |
+| **Horizon 3 — Frontier: the autonomous containment plane** | the execution layer of the SOC: kernel and runtime read directly, every conclusion replayed in a microVM, exact containment | 22 | ✅ 0 · 🟡 35 · ⬜ 67 |
+| **Horizon 4 — Category leader** | one console for red, blue and purple; enterprise identity, governance and compliance evidence | 18 | ✅ 0 · 🟡 45 · ⬜ 27 |
+
 ## 🧭 How we build
 
 - **Solution first.** Every finding, message and page leads with the fix.
 - **Proof, not claims.** A finding counts only when an attack worked on an isolated duplicate; a fix ships only when
   the re-attack fails and the service stays healthy.
-- **One static Go binary**, and around it the language each job needs: YAML for packs, each SIEM's own query
-  language, TypeScript for the browser guard.
+- **One static Go binary.** C is kept for the planned eBPF kernel probes, attack frameworks and open-source tools run
+  only in isolated containers, packs are YAML, and the browser parts are TypeScript and type-checked JavaScript with
+  no framework.
 - **Open core.** The Securenetes core is Apache-2.0 and built in the open.
 
 ## 🚧 Also at Ideolect
