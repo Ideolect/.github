@@ -1,0 +1,19 @@
+{
+  "name": "Ideolect All 9 Repos",
+  "customizations": {
+    "codespaces": {
+      "repositories": {
+        "Ideolect/Securenetes": { "permissions": { "contents": "write" } },
+        "Ideolect/Ideolect-Starategy": { "permissions": { "contents": "write" } },
+        "Ideolect/Securenetes-ops": { "permissions": { "contents": "write" } },
+        "Ideolect/Securenetes-Enterprise": { "permissions": { "contents": "write" } },
+        "Ideolect/securenetes-guard": { "permissions": { "contents": "write" } },
+        "Ideolect/securenetes-siem": { "permissions": { "contents": "write" } },
+        "Ideolect/securenetes-bench": { "permissions": { "contents": "write" } },
+        "Ideolect/securenetes-packs": { "permissions": { "contents": "write" } }
+      }
+    }
+  },
+  "postCreateCommand": "bash -c 'for r in Securenetes Ideolect-Starategy Securenetes-ops Securenetes-Enterprise securenetes-guard securenetes-siem securenetes-bench securenetes-packs; do [ -d /workspaces/$r ] || git clone https://github.com /workspaces/$r; done'",
+  "workspaceFolder": "/workspaces/.github"
+}
