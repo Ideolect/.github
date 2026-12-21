@@ -1,5 +1,6 @@
 {
   "folders": [
+    { "name": ".github", "path": "." },
     { "name": "Securenetes", "path": "../Securenetes" },
     { "name": "Ideolect-Starategy", "path": "../Ideolect-Starategy" },
     { "name": "Securenetes-ops", "path": "../Securenetes-ops" },
@@ -7,8 +8,7 @@
     { "name": "securenetes-guard", "path": "../securenetes-guard" },
     { "name": "securenetes-siem", "path": "../securenetes-siem" },
     { "name": "securenetes-bench", "path": "../securenetes-bench" },
-    { "name": "securenetes-packs", "path": "../securenetes-packs" },
-    { "name": ".github", "path": "." }
+    { "name": "securenetes-packs", "path": "../securenetes-packs" }
   ],
   "settings": {}
 }

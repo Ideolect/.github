@@ -14,6 +14,6 @@
       }
     }
   },
-  "postCreateCommand": "bash -c 'for r in Securenetes Ideolect-Starategy Securenetes-ops Securenetes-Enterprise securenetes-guard securenetes-siem securenetes-bench securenetes-packs; do [ -d /workspaces/$r ] || git clone https://github.com /workspaces/$r; done'",
+  "postCreateCommand": "bash -c 'for r in Securenetes Ideolect-Starategy Securenetes-ops Securenetes-Enterprise securenetes-guard securenetes-siem securenetes-bench securenetes-packs; do [ -d /workspaces/$r ] || gh repo clone Ideolect/$r /workspaces/$r; done'",
   "workspaceFolder": "/workspaces/.github"
 }
