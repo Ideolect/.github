@@ -1,14 +1,15 @@
+// Ideolect · Pencore | .github | SPDX-License-Identifier: Apache-2.0 | (c) 2026 Mahammadali Palsaniya (Ideolect)
 {
   "folders": [
     { "name": ".github", "path": "." },
-    { "name": "Securenetes", "path": "../Securenetes" },
+    { "name": "Pencore", "path": "../Pencore" },
     { "name": "Ideolect-Starategy", "path": "../Ideolect-Starategy" },
-    { "name": "Securenetes-ops", "path": "../Securenetes-ops" },
-    { "name": "Securenetes-Enterprise", "path": "../Securenetes-Enterprise" },
-    { "name": "securenetes-guard", "path": "../securenetes-guard" },
-    { "name": "securenetes-siem", "path": "../securenetes-siem" },
-    { "name": "securenetes-bench", "path": "../securenetes-bench" },
-    { "name": "securenetes-packs", "path": "../securenetes-packs" }
+    { "name": "Pencore-ops", "path": "../Pencore-ops" },
+    { "name": "Pencore-Enterprise", "path": "../Pencore-Enterprise" },
+    { "name": "pencore-guard", "path": "../pencore-guard" },
+    { "name": "pencore-siem", "path": "../pencore-siem" },
+    { "name": "pencore-bench", "path": "../pencore-bench" },
+    { "name": "pencore-packs", "path": "../pencore-packs" }
   ],
   "settings": {}
 }

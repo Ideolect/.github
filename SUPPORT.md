@@ -1,4 +1,4 @@
-<!-- Ideolect · Securenetes | .github | SPDX-License-Identifier: Apache-2.0 | (c) 2026 Mahammadali Palsaniya (Ideolect) -->
+<!-- Ideolect · Pencore | .github | SPDX-License-Identifier: Apache-2.0 | (c) 2026 Mahammadali Palsaniya (Ideolect) -->
 # Getting help
 
 - **How do I use it?** Read the repository's README, then open a GitHub Discussion or issue.
@@ -6,4 +6,4 @@
 - **A vulnerability:** never in public; see [SECURITY.md](SECURITY.md).
 
 ---
-<sub>Ideolect · Securenetes</sub>
+<sub>Ideolect · Pencore</sub>
