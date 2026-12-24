@@ -1,19 +1,20 @@
+// Ideolect · Pencore | .github | SPDX-License-Identifier: Apache-2.0 | (c) 2026 Mahammadali Palsaniya (Ideolect)
 {
   "name": "Ideolect All 9 Repos",
   "customizations": {
     "codespaces": {
       "repositories": {
-        "Ideolect/Securenetes": { "permissions": { "contents": "write" } },
+        "Ideolect/Pencore": { "permissions": { "contents": "write" } },
         "Ideolect/Ideolect-Starategy": { "permissions": { "contents": "write" } },
-        "Ideolect/Securenetes-ops": { "permissions": { "contents": "write" } },
-        "Ideolect/Securenetes-Enterprise": { "permissions": { "contents": "write" } },
-        "Ideolect/securenetes-guard": { "permissions": { "contents": "write" } },
-        "Ideolect/securenetes-siem": { "permissions": { "contents": "write" } },
-        "Ideolect/securenetes-bench": { "permissions": { "contents": "write" } },
-        "Ideolect/securenetes-packs": { "permissions": { "contents": "write" } }
+        "Ideolect/Pencore-ops": { "permissions": { "contents": "write" } },
+        "Ideolect/Pencore-Enterprise": { "permissions": { "contents": "write" } },
+        "Ideolect/Pencore-guard": { "permissions": { "contents": "write" } },
+        "Ideolect/Pencore-siem": { "permissions": { "contents": "write" } },
+        "Ideolect/Pencore-bench": { "permissions": { "contents": "write" } },
+        "Ideolect/Pencore-packs": { "permissions": { "contents": "write" } }
       }
     }
   },
-  "postCreateCommand": "bash -c 'for r in Securenetes Ideolect-Starategy Securenetes-ops Securenetes-Enterprise securenetes-guard securenetes-siem securenetes-bench securenetes-packs; do [ -d /workspaces/$r ] || gh repo clone Ideolect/$r /workspaces/$r; done'",
+  "postCreateCommand": "bash -c 'for r in Pencore Ideolect-Starategy Pencore-ops Pencore-Enterprise pencore-guard pencore-siem pencore-bench pencore-packs; do [ -d /workspaces/$r ] || gh repo clone Ideolect/$r /workspaces/$r; done'",
   "workspaceFolder": "/workspaces/.github"
 }

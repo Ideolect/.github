@@ -1,52 +1,49 @@
-<!-- Ideolect · Securenetes | .github | SPDX-License-Identifier: Apache-2.0 | (c) 2026 Mahammadali Palsaniya (Ideolect) -->
+<!-- Ideolect · Pencore | .github | SPDX-License-Identifier: Apache-2.0 | (c) 2026 Mahammadali Palsaniya (Ideolect) -->
 <div align="center">
 
 # Ideolect
 
 **Software built in India, for the whole world.**
 
-[![Securenetes](https://img.shields.io/badge/Securenetes-open_core-0b7a65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ideolect/Securenetes)
-[![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-5fd0b4?style=for-the-badge&labelColor=07090a)](https://github.com/Ideolect/Securenetes/blob/main/LICENSE)
-[![Website](https://img.shields.io/badge/securenetes.storive.in-website-7aa7ff?style=for-the-badge&labelColor=07090a)](https://securenetes.storive.in)
+[![Pencore](https://img.shields.io/badge/Pencore-one_platform_against_every_attack-0b7a65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ideolect/Pencore)
+[![Licence: Pencore Licence](https://img.shields.io/badge/licence-Pencore_Licence-5fd0b4?style=for-the-badge&labelColor=07090a)](https://github.com/Ideolect/Pencore/blob/main/LICENSE)
+[![Website](https://img.shields.io/badge/website-visit-7aa7ff?style=for-the-badge&labelColor=07090a)](https://securenetes.storive.in)
 
 </div>
 
-## 🛡️ Securenetes
+## 🛡️ Pencore
 
-**One product for the whole fight.** Securenetes finds how an attacker gets in and proves it on an isolated copy of
-your systems, heals it with evidence, locks it, fights back live, checks that every defence fires, and watches where
-sensitive data lives. Red, blue and purple teams in one static Go binary, with the strongest open-source tools plugged
-in as adapters. Kubernetes, CI/CD, code and dependencies, containers, Linux and Windows hosts and their network, AWS
-and web apps. Nothing in production changes until you approve it.
+**One cyber security platform for everything a company runs.** Pencore reads code, cloud, servers, networks,
+containers, pipelines and databases, finds the bugs, and attacks them in an isolated sandbox away from production.
+You get the attack that worked, its evidence, and how a real attacker would use it, live in Prometheus, Grafana and your
+SIEM. It never changes your files or your systems.
 
 ```mermaid
 flowchart LR
-  D["🔍 Discover"] --> V["🧪 Prove on an isolated mirror"] --> R["🩹 Verified fix + signed evidence"]
-  R --> E["🔒 Enforce"] --> L["🛡️ Defend live"]
+  D["🔍 Find"] --> V["🧪 Prove in the sandbox"] --> R["💬 Explain it like an attacker"]
+  R --> L["📡 Watch"]
   L -. every new change .-> D
 ```
 
-**Try it:** `securenetes on ./your-infra` runs the whole loop on your own machine. Only fixes that passed on the
-mirror are applied, and only when you add `--apply`.
+**Try it:** `pencore on ./your-infra` runs all of it on your own machine.
 
 | Repository | What it is |
 |---|---|
-| [**Securenetes**](https://github.com/Ideolect/Securenetes) | The open core: one Go binary, Apache-2.0. Start here. |
-| [securenetes-packs](https://github.com/Ideolect/securenetes-packs) | Attack tools, techniques, heals and scanner adapters as YAML, checked by the core's own gates |
-| [securenetes-bench](https://github.com/Ideolect/securenetes-bench) | Real targets with proven bugs and answer keys: the scoreboard Securenetes is measured on |
-| [securenetes-siem](https://github.com/Ideolect/securenetes-siem) | Detections and dashboards for Sentinel, Splunk and Elastic, reading Securenetes' OCSF events |
-| [securenetes-guard](https://github.com/Ideolect/securenetes-guard) | A browser guard that keeps Aadhaar, PAN, keys and customer data out of AI tools; the text never leaves the browser |
-| [securenetes-sigma-cli](https://github.com/Ideolect/securenetes-sigma-cli) | Sigma rules converted to Splunk, Elastic and Sentinel queries, in one pinned container |
-| [securenetes-mobile-adapters](https://github.com/mzpworkspace/securenetes-mobile-adapters) | Pinned apktool, JADX and APKiD containers that unpack mobile apps for scanning |
+| [**Pencore**](https://github.com/Ideolect/Pencore) | The platform: one Go binary, source visible, all rights reserved. Start here. |
+| [Pencore-packs](https://github.com/Ideolect/Pencore-packs) | Attack tools, techniques and scanner adapters as YAML, checked by the platform's own gates |
+| [Pencore-bench](https://github.com/Ideolect/Pencore-bench) | Real targets with proven bugs and answer keys: the scoreboard Pencore is measured on |
+| [Pencore-siem](https://github.com/Ideolect/Pencore-siem) | Content for Sentinel, Splunk and Elastic that reads Pencore's OCSF events |
+| [Pencore-guard](https://github.com/Ideolect/Pencore-guard) | The design of a browser guard that keeps Aadhaar, PAN, keys and customer data out of AI tools |
+| [Pencore-sigma-cli](https://github.com/Ideolect/Pencore-sigma-cli) | Sigma rules converted to Splunk, Elastic and Sentinel queries, in one pinned container |
 
 ## 🧭 How we build
 
-- **Solution first.** Every finding, message and page leads with the fix.
-- **Proof, not claims.** A finding counts only when an attack worked on an isolated duplicate; a fix ships only when
-  the re-attack fails and the service stays healthy.
+- **Solution first.** Every message and page leads with the answer.
+- **Proof, not claims.** A bug is called proven only when our own attack worked on an isolated copy and its own marker
+  came back.
 - **One static Go binary.** Kernel probes are eBPF in C, open-source tools and attack frameworks run only in isolated
   containers, packs are YAML, and the browser parts are TypeScript and type-checked JavaScript with no framework.
-- **Open core.** The Securenetes core is Apache-2.0 and built in the open.
+- **Source visible.** Anyone can read what Pencore does. Copying, changing or selling it needs written permission.
 
 ## 🌱 Also at Ideolect
 
@@ -60,4 +57,4 @@ mirror are applied, and only when you add `--apply`.
 Website: [securenetes.storive.in](https://securenetes.storive.in) · Security reports: [SECURITY.md](https://github.com/Ideolect/.github/blob/main/SECURITY.md) · Contributing: [CONTRIBUTING.md](https://github.com/Ideolect/.github/blob/main/CONTRIBUTING.md)
 
 ---
-<sub>Ideolect · Securenetes</sub>
+<sub>Ideolect · Pencore</sub>

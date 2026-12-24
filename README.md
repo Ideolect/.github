@@ -1,4 +1,4 @@
-<!-- Ideolect · Securenetes | .github | SPDX-License-Identifier: Apache-2.0 | (c) 2026 Mahammadali Palsaniya (Ideolect) -->
+<!-- Ideolect · Pencore | .github | SPDX-License-Identifier: Apache-2.0 | (c) 2026 Mahammadali Palsaniya (Ideolect) -->
 <div align="center">
 
 # Ideolect/.github
@@ -40,9 +40,9 @@ bash tools/check-mark.sh       # every file carries the Ideolect mark (CI)
 
 - A change here reaches every repository that has no file of its own, so keep each file short, general and true for
   all of them. Anything specific to one product belongs in that product's repository.
-- Every file carries the Ideolect · Securenetes header. No secrets, keys or personal data, ever.
-- Read the core's [`CLAUDE.md`](https://github.com/Ideolect/Securenetes/blob/main/CLAUDE.md) and
-  [`docs/REPOS.md`](https://github.com/Ideolect/Securenetes/blob/main/docs/REPOS.md) before changing the profile.
+- Every file carries the Ideolect · Pencore header. No secrets, keys or personal data, ever.
+- Read the core's [`CLAUDE.md`](https://github.com/Ideolect/Pencore/blob/main/CLAUDE.md) and
+  [`docs/REPOS.md`](https://github.com/Ideolect/Pencore/blob/main/docs/REPOS.md) before changing the profile.
 
 ## Licence and contact
 
@@ -50,4 +50,4 @@ Apache License 2.0, see [LICENSE](LICENSE). [Ideolect](https://github.com/Ideole
 [mhdali@storive.in](mailto:mhdali@storive.in)
 
 ---
-<sub>Ideolect · Securenetes</sub>
+<sub>Ideolect · Pencore</sub>

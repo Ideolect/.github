@@ -1,6 +1,6 @@
-# Ideolect · Securenetes | .github | SPDX-License-Identifier: Apache-2.0 | (c) 2026 Mahammadali Palsaniya (Ideolect)
+# Ideolect · Pencore | .github | SPDX-License-Identifier: Apache-2.0 | (c) 2026 Mahammadali Palsaniya (Ideolect)
 name: Feature
-description: Something Securenetes should do
+description: Something Pencore should do
 labels: [enhancement]
 body:
   - type: textarea
